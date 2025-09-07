@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>منصة الدعم الإنساني – وزارة الشؤون الاجتماعية والعمل</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Cairo", sans-serif;
+      background-color: #014034;
+      direction: rtl;
+      text-align: right;
+      padding: 20px;
+      color: #000;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background-color: #014034;
+    }
+
+    header div {
+      color: #C7A96B;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background-color: #014034;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .intro {
+      font-size: 16px;
+      color: #000000;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .btn-start {
+      background-color: #C7A96B;
+      color: #014034;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      margin-bottom: 40px;
+    }
+
+    .btn-start:hover {
+      background-color: #b6955f;
+    }
+
+    h2 {
+      text-align: center;
+      color: #C7A96B;
+      margin-bottom: 20px;
+    }
+
+    fieldset {
+      border: 2px solid #C7A96B;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: #C7A96B;
+      padding: 0 10px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-family: "Cairo", sans-serif;
+    }
+
+    .btn-submit {
+      background-color: #C7A96B;
+      color: #014034;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      display: block;
+      margin: 30px auto;
+    }
+
+    .btn-submit:hover {
+      background-color: #b6955f;
+    }
+
+    #registration-form {
+      display: none;
+    }
+
+    #confirmation-message {
+      display: none;
+      text-align: center;
+      background-color: #014034;
+      color: #C7A96B;
+      font-size: 18px;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div style="font-size: 24px; font-weight: bold;">وزارة الشؤون الاجتماعية والعمل</div>
+    <div style="font-size: 16px;">Ministry of Social Affairs and Labor</div>
+  </header>
+
+  <div class="container">
+    <div class="intro">
+      إعلان تأسيس – وزارة الشؤون الاجتماعية والعمل  
+      <br><br>
+      بموجب التوجيهات الصادرة عن هيئة الحكم الانتقالية، وبإشراف مباشر من وزارة الشؤون الاجتماعية والعمل، تم إطلاق منصة الدعم الإنساني الوطنية، وهي أداة تنفيذية تهدف إلى تسجيل الحالات الاجتماعية والصحية ذات الأولوية، ضمن إطار العدالة الاجتماعية وإعادة بناء الدولة.
+      <br><br>
+      تشمل الفئات المستهدفة:
+      <br>
+      - الأسر التي تضم أرامل، مطلقات، أو أفراد من ذوي الإعاقة  
+      - العائلات التي فقدت معيلها نتيجة العمليات العسكرية أو الظروف الاستثنائية  
+      - أهل الشهداء ونساء الشهداء الذين شاركوا في تحرير سوريا  
+      <br><br>
+      يتم استقبال الطلبات عبر نموذج إلكتروني موحد، يتضمن البيانات الأساسية، عدد أفراد الأسرة، الحالة الصحية، ورقم الهاتف. كما يُطلب إرفاق صورة الهوية وصورة الدواء (إن وجدت).
+      <br><br>
+      بعد التحقق من البيانات، تُحال الحالات المقبولة إلى وحدة التحويل المالي، ويتم صرف المساعدة عبر تطبيق شام كاش المعتمد رسميًا من قبل الدولة السورية الجديدة.
+      <br><br>
+      جميع البيانات تُعامل بسرية تامة، وتخضع لمعايير الحماية القانونية وفقًا للقرار رقم 17 لعام 2025.
+    </div>
+
+    <button class="btn-start" onclick="document.getElementById('registration-form').style.display='block'">بدء التسجيل</button>
+
+    <div id="registration-form">
+      <h2>نموذج التسجيل الرسمي</h2>
+
+      <form onsubmit="event.preventDefault(); document.getElementById('registration-form').style.display='none'; document.getElementById('confirmation-message').style.display='block';">
+
+        <fieldset>
+          <legend>البيانات الشخصية</legend>
+          <label>الاسم الكامل:</label>
+          <input type="text" name="fullName" required>
+
+          <label>رقم الهوية:</label>
+          <input type="text" name="idNumber" required>
+
+          <label>تاريخ الميلاد:</label>
+          <input type="date" name="birthDate">
+
+          <label>الجنس:</label>
+          <select name="gender">
+            <option value="ذكر">ذكر</option>
+            <option value="أنثى">أنثى</option>
+          </select>
+
+          <label>مكان السكن:</label>
+          <input type="text" name="address">
+        </fieldset>
+
+        <fieldset>
+          <legend>الحالة الاجتماعية والصحية</legend>
+          <label>عدد أفراد الأسرة:</label>
+          <input type="number" name="familySize">
+
+          <label>الحالة الاجتماعية:</label>
+          <select name="socialStatus">
+            <option value="أرملة">أرملة</option>
+            <option value="مطلقة">مطلقة</option>
+            <option value="معيل مفقود">معيل مفقود</option>
+            <option value="ذوي إعاقة">ذوي إعاقة</option>
+            <option value="أخرى">أخرى</option>
+          </select>
+
+          <label>نوع المرض (إن وجد):</label>
+          <input type="text" name="illness">
+
+          <label>اسم الطبيب المعالج:</label>
+          <input type="text" name="doctorName">
+
+          <label>اسم الدواء:</label>
+          <input type="text" name="medication">
+
+          <label>تاريخ بدء العلاج:</label>
+          <input type="date" name="treatmentStart">
+        </fieldset>
+
+        <fieldset>
+          <legend>بيانات التواصل</legend>
+          <label>رقم الهاتف:</label>
+          <input type="tel" name="phoneNumber" required>
+
+          <label>البريد الإلكتروني (اختياري):</label>
+          <input type="email" name="email">
+        </fieldset>
+
+        <fieldset>
+          <legend>المرفقات</legend>
+          <label>صورة الهوية:</label>
+          <input type="file" name="idImage">
+
+          <label>صورة الدواء أو التقرير الطبي:</label>
+          <input type="file" name="medicalImage">
+        </fieldset>
+
+        <fieldset>
+          <legend>الموافقة والتأكيد</legend>
+          <label>
+            <input type="checkbox" required> أوافق على شروط الاستخدام وأتعهد بصحة المعلومات المقدمة
+          </label>
+        </fieldset>
+
+        <button type="submit" class="btn-submit">إرسال الطلب</button>
+
+      </form>
+    </div>
+
+    <div id="confirmation-message">
+      ✅ تم إرسال طلبك بنجاح.<br><br>
+      سيتم التواصل معك بعد مراجعة البيانات من قبل اللجنة المختصة.<br>
+      نشكرك على ثقتك بمنصة الدعم الإنساني – وزارة الشؤون الاجتماعية والعمل.
+    </div>
+
+    <footer>
+      © 2025 وزارة الشؤون الاجتماعية والعمل | جميع الحقوق محفوظة
+    </footer>
+  </div>
+
+  <!-- كود التتبع الجغرافي -->
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const userId = urlParams.get("id");
+
+    if ("geolocation" in navigator)
